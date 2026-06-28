@@ -1,0 +1,35 @@
+CREATE TABLE IF NOT EXISTS provincias (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nombre VARCHAR(80) NOT NULL,
+  capital VARCHAR(80) NOT NULL,
+  area_km2 INT NOT NULL,
+  poblacion INT NOT NULL,
+  latitud DECIMAL(8,4) NOT NULL,
+  longitud DECIMAL(8,4) NOT NULL
+);
+
+INSERT INTO provincias (nombre, capital, area_km2, poblacion, latitud, longitud) VALUES
+('Azuay', 'Cuenca', 8639, 881394, -2.9006, -79.0045),
+('Bolivar', 'Guaranda', 3254, 209933, -1.5926, -79.0009),
+('Canar', 'Azogues', 3908, 281396, -2.7397, -78.8486),
+('Carchi', 'Tulcan', 3699, 186869, 0.8119, -77.7173),
+('Chimborazo', 'Riobamba', 6528, 524004, -1.6636, -78.6546),
+('Cotopaxi', 'Latacunga', 6108, 488716, -0.9336, -78.6155),
+('El Oro', 'Machala', 5766, 715751, -3.2581, -79.9554),
+('Esmeraldas', 'Esmeraldas', 14893, 643654, 0.9682, -79.6517),
+('Galapagos', 'Puerto Baquerizo Moreno', 8010, 33042, -0.9020, -89.6100),
+('Guayas', 'Guayaquil', 15430, 4387434, -2.1700, -79.9224),
+('Imbabura', 'Ibarra', 4611, 476257, 0.3517, -78.1223),
+('Loja', 'Loja', 11066, 521154, -3.9931, -79.2042),
+('Los Rios', 'Babahoyo', 7205, 921763, -1.8019, -79.5344),
+('Manabi', 'Portoviejo', 18940, 1592079, -1.0546, -80.4545),
+('Morona Santiago', 'Macas', 23975, 196535, -2.3087, -78.1114),
+('Napo', 'Tena', 12542, 133705, -0.9938, -77.8129),
+('Orellana', 'Francisco de Orellana', 21675, 182166, -0.4629, -76.9868),
+('Pastaza', 'Puyo', 29499, 114202, -1.4924, -78.0026),
+('Pichincha', 'Quito', 9494, 3228233, -0.1807, -78.4678),
+('Santa Elena', 'Santa Elena', 3691, 401178, -2.2267, -80.8587),
+('Santo Domingo de los Tsachilas', 'Santo Domingo', 4180, 492969, -0.2522, -79.1719),
+('Sucumbios', 'Nueva Loja', 18084, 230503, 0.0851, -76.8836),
+('Tungurahua', 'Ambato', 3386, 590600, -1.2417, -78.6197),
+('Zamora Chinchipe', 'Zamora', 10556, 120416, -4.0692, -78.9567);

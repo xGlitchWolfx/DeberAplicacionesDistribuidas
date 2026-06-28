@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mapa del Ecuador</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Mapa del Ecuador</h1>
+    <p>Provincias, capital, area y poblacion desde MySQL con Flask y Docker.</p>
+  </header>
+
+  <main>
+    <section class="mapa">
+      <div id="mapa" class="mapa-panel"></div>
+    </section>
+
+    <section class="datos">
+      <div class="estado">
+        <span>Respondio:</span>
+        <strong id="servidor">Cargando...</strong>
+      </div>
+
+      <article id="detalle" class="detalle">
+        <h2>Seleccione una provincia</h2>
+        <p>Haga clic en un punto del mapa para ver sus datos.</p>
+      </article>
+
+      <div id="lista" class="lista"></div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

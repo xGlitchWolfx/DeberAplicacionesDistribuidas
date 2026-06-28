@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f6f4;
+  color: #17211c;
+}
+
+header {
+  padding: 24px;
+  background: #12372a;
+  color: white;
+}
+
+h1 {
+  margin: 0 0 8px;
+}
+
+p {
+  margin: 0;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.mapa-panel {
+  height: 620px;
+  border: 2px solid #9bb8a5;
+}
+
+.punto {
+  background: #d64045;
+  border: 3px solid white;
+  border-radius: 50%;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.45);
+}
+
+.punto.activo {
+  background: #ffb703;
+  border-color: #17211c;
+}
+
+.datos {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.estado,
+.detalle,
+.lista button {
+  border: 1px solid #cbd8cf;
+  background: white;
+  border-radius: 6px;
+}
+
+.estado {
+  padding: 12px;
+}
+
+.detalle {
+  padding: 18px;
+}
+
+.detalle h2 {
+  margin: 0 0 12px;
+}
+
+.detalle p {
+  margin: 8px 0;
+}
+
+.lista {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  max-height: 360px;
+  overflow: auto;
+}
+
+.lista button {
+  padding: 10px;
+  text-align: left;
+  cursor: pointer;
+  font: inherit;
+}
+
+.lista button:hover {
+  background: #e8f1ec;
+}
+
+@media (max-width: 850px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+
+  .mapa-panel {
+    height: 520px;
+  }
+}
